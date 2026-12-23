@@ -70,6 +70,13 @@ var GA_ID = "";
     display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;}
   .lnk{background:none;border:none;color:var(--ink-2);font:inherit;cursor:pointer;font-size:13px;}
   .lnk:hover{color:var(--ink);}
+  @media(max-width:480px){
+    .top-in{padding:5px 12px;gap:6px;flex-wrap:wrap;}
+    .mark{font-size:16px;gap:0;}
+    .mark .spin,.mark .tld{display:none;}
+    .top .right{gap:0;}
+    .top .lnk{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;white-space:nowrap;}
+  }
 
   /* stepper */
   .stepper{display:none;gap:8px;justify-content:center;padding:20px 0 4px;}
